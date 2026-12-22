@@ -57,7 +57,7 @@ Works on Android TV, TV boxes and phones with Android 8 or newer.
 
 **Turn it on** - open FlashKey, press the first line, «Keyboard», and switch FlashKey on. Then press «Keyboard» once more and choose FlashKey. Your usual keyboard stays on the device, you can switch back at any time.
 
-Some TVs have no list of keyboards in the settings (Sber Salute TV, for example) - there FlashKey can be turned on only from a computer.
+Some TVs have no list of keyboards in the settings - there FlashKey can be turned on only from a computer.
 
 ## How to check the file
 
