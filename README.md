@@ -22,7 +22,7 @@ Typing on a TV with a remote is slow, and most keyboards were never made for it.
 ## What you get
 
 - 📺 **Made for the remote** - the arrows and OK reach every key. On a phone it becomes a usual touch keyboard by itself.
-- 📱 **Type on the TV from a phone** - point the camera at the code on the screen and type. Nothing to install on the phone; both must be on the same Wi-Fi.
+- 📱 **Type on the TV from a phone** - point the camera at the code on the screen and type. Nothing to install on the phone; both must be on the same Wi-Fi. With FlashKey on the phone there is a safer way too: **Type on the TV** in its settings.
 - 🌍 **12 languages with word suggestions** - English, Russian, Chinese, Japanese, Hindi, Spanish, French, German, Italian, Portuguese, Polish and Turkish. Suggestions work without the internet.
 - 🎨 **Your own theme** - dark, light or your own: choose the colours and put your own picture under the keys, on a TV too.
 - 📋 **Clipboard** - copied texts at hand, the important ones pinned.
@@ -39,7 +39,7 @@ The menu is in English, Russian and Chinese.
 - What you type is not sent to us or to anyone else.
 - Your words and copied texts stay on your device; you can switch this off and delete them in the settings.
 - Words typed in password fields are never remembered.
-- FlashKey needs the network only for typing and sending a picture from your phone, inside your home Wi-Fi. On someone else's Wi-Fi, do not type passwords from your phone.
+- FlashKey needs the network only for typing and sending a picture from your phone, inside your home Wi-Fi. On someone else's Wi-Fi, connect through **Type on the TV** in the FlashKey settings on your phone: it is safer. For that it asks for the camera, only to read the code on the TV. The camera is optional and not needed on a TV.
 
 Android warns that a keyboard can see everything you type. It shows this warning for every keyboard you install.
 
@@ -67,7 +67,7 @@ Download FlashKey only from **[flashdapp.app](https://flashdapp.app/flashkey)** 
 
 | File | SHA-256 |
 |---|---|
-| FlashKey-2.2.apk | `15442b82d21346e40a40b930269aeca9cba27d74f64255c9a39488e793ec4d51` |
+| FlashKey-2.2.apk | `9ed37ccd4c64ec4c9389ddbc6983137929a85abbb25ac82b7373f96252b6b805` |
 
 Count it for your file and compare:
 
