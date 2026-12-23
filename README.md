@@ -4,7 +4,7 @@
 
 <p align="center"><b>A keyboard for your TV and phone.</b><br>
 Easy with a remote. Beautiful on a phone.<br>
-Free · about 1 MB · no sign-up · no ads · no tracking</p>
+Free · 0.88 MB · no sign-up · no ads · no tracking</p>
 
 <p align="center">
   <a href="https://github.com/FlashDapp/FlashKey/releases/latest"><b>Download</b></a> ·
@@ -23,16 +23,23 @@ Typing on a TV with a remote is slow, and most keyboards were never made for it.
 
 - 📺 **Made for the remote** - the arrows and OK reach every key. On a phone it becomes a usual touch keyboard by itself.
 - 📱 **Type on the TV from a phone** - point the camera at the code on the screen and type. Nothing to install on the phone; both must be on the same Wi-Fi. With FlashKey on the phone there is a safer way too: **Type on the TV** in its settings.
+- ✍️ **Swipe typing** - draw your finger over the letters without lifting it: the word shows while you draw. Choose the colour and width of the line. On a phone, in English and Russian.
 - 🌍 **12 languages with word suggestions** - English, Russian, Chinese, Japanese, Hindi, Spanish, French, German, Italian, Portuguese, Polish and Turkish. Suggestions work without the internet.
 - 🎨 **Your own theme** - dark, light or your own: choose the colours and put your own picture under the keys, on a TV too.
 - 📋 **Clipboard** - copied texts at hand, the important ones pinned.
-- 😊 Smileys, undo for erased text, vibration on a phone.
+- 🎤 **Voice and translator** - on a phone they work through the apps you already have on it.
+- 📏 **Height and vibration** - on a phone, pull the keyboard by its top edge and choose how strongly the keys vibrate.
+- 😊 Smileys and undo for erased text.
 
 The menu is in English, Russian and Chinese.
 
-| Themes | Clipboard |
-|---|---|
-| <img src="shots/themes.webp" alt="Themes" width="400"> | <img src="shots/clipboard.webp" alt="Clipboard" width="400"> |
+| Swipe typing | Themes | Clipboard |
+|---|---|---|
+| <img src="shots/swipe.webp" alt="Swipe typing" width="270"> | <img src="shots/themes.webp" alt="Themes" width="270"> | <img src="shots/clipboard.webp" alt="Clipboard" width="270"> |
+
+## FlashKey and popular keyboards
+
+<p align="center"><img src="shots/compare.webp" alt="FlashKey compared with LeanKey, Gboard, SwiftKey, Samsung and Yandex keyboards: size, TV remote, typing by QR, privacy, customization, clipboard, languages" width="820"></p>
 
 ## Your privacy
 
@@ -67,7 +74,7 @@ Download FlashKey only from **[flashdapp.app](https://flashdapp.app/flashkey)** 
 
 | File | SHA-256 |
 |---|---|
-| FlashKey-2.2.apk | `9ed37ccd4c64ec4c9389ddbc6983137929a85abbb25ac82b7373f96252b6b805` |
+| FlashKey-2.2.apk | `2068acea312880ae41fb76b4a7da0a0dbcaf4a5091e3cccca6d29ee7fa84818f` |
 
 Count it for your file and compare:
 
